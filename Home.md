@@ -4,7 +4,7 @@
 
 ## 基本的なクラス
 - [点を表すクラス](https://github.com/harumo11/pcl_tutorial/wiki/PointXYZ)
-- [点群を表すクラス](
+- [点群を表すクラス](https://github.com/harumo11/pcl_tutorial/wiki/PointCloud)
 
 ## CADソフトからの変換
 - STL -> OBJ

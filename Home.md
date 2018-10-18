@@ -3,8 +3,8 @@
 ## インストール
 
 ## 基本的なクラス
-- 点を表すクラス(pcl::PointXYZ)
-- 点群を表すクラス(pcl::PointCloud<>)
+- [点を表すクラス](https://github.com/harumo11/pcl_tutorial/wiki/PointXYZ)
+- [点群を表すクラス](
 
 ## CADソフトからの変換
 - STL -> OBJ

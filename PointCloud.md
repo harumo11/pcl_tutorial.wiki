@@ -32,5 +32,10 @@ point_cloud.width = 5;
 point_cloud.height = 1;
 point_cloud.is_denth = false;
 point_cloud.points.resize(point_cloud.width * point_cloud.height);
+
+for (size_t i = 0; i < point_cloud.points.size(); i++){
+    point_cloud.points[i].x = rand();
+    point_cloud.points[i].y = rand();
+    point_cloud.points[i].z = rand();
+}
 ```
-for (size_t i = 0; i < point_cloud

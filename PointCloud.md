@@ -9,7 +9,7 @@ cvでいうMatみたいなクラス．
 |メンバ変数・関数|説明|
 |--------------|----|
 |width|もし，点群データが画像データとして構成されている場合の点群の横幅|
-|height|widthとの縦版|
+|height|widthの縦版|
 |is_denth|Nan(Not a Number)やinf(無限大の値)が点群中に格納されているかを表す．**true**なら入ってないことを表す．|
 |points|点群中の一つの点を表すメンバ変数．pcl::PointXYZで点群を初期化してるなら，PointXYZのx,y,zなどにアクセスできる|
 |points.size()|点群に含まれる点の数|

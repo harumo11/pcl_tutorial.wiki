@@ -16,3 +16,7 @@ add_executable(your_program your_program.cpp)
 
 target_link_libraries(your_program ${PCL_LIBRARIES})
 ```
+
+**cmake .** したときにいくつか"NOT Found"が出るけど
+焦ることなかれ，これらは特定のデバイスのSDKがインストールされていないと言ってるだけで
+OpenNIは何もしなくてもインストールされるし，問題ないぞ

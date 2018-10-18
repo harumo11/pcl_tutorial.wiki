@@ -18,7 +18,7 @@
 - 点群ビューワ
 
 ## 処理
-### [点群の移動・回転](https://github.com/harumo11/pcl_tutorial/wiki/Translation)
+### [点群の移動・回転](https://github.com/harumo11/pcl_tutorial/wiki/Transform)
 ### バウンディングボックス
 - Object Oriented Bounding Box
 - Axis Aligned Bounding Box

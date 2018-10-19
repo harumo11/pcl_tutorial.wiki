@@ -9,6 +9,13 @@ pcl::visualization::PC:Visualizer viewer("viewer_name");
 viewer.addPointCloud<pcl::PointXYZ>(point_cloud, "cloud_name");
 ```
 というふうにたった２行で表示させることが可能です．
+ちなみに，デフォルトではビューワーの正面はｚ軸（青）になっています．
+
+|軸|色|
+|---|--|
+|x|赤|
+|y|緑|
+|z|青|
 
 ## 点群の設定を変更
 例えば，この点群は赤色で表して，この点群は青色であらわしたいということはよくあることなので，

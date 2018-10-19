@@ -1,7 +1,7 @@
 # Point Cloud Library のチュートリアル
 
 ## [インストール](https://github.com/harumo11/pcl_tutorial/wiki/Install)
-
+## [ビルド](https://github.com/harumo11/pcl_tutorial/wiki/Build)
 
 ## 基本的なクラス
 - [点を表すクラス](https://github.com/harumo11/pcl_tutorial/wiki/PointXYZ)

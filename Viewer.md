@@ -61,13 +61,14 @@ Eigen::Matrix3f rotational_matrix;
 
 //箱の位置を設定
 Eigen::Vector3f cube_position(x, y, z);
-//箱の姿勢を設定
+//箱の姿勢を設定．回転行列からクォータニオンを生成している．
 Eigen::Quaternionf quat(rotational_matrix);
 
 //Cubeをビューワーに設定
 viwer.addCube(position, quat, x_length, y_length, z_length, "cube_name");
 ```
 ここで，double型のx_length,y_length,z_lengthは各辺の長さで，単位はmです.
+
 この他にもaddCube関数は下記のようなバージョンもあります．
 ```
 viewer.addCube(position, quat, x_max_point, x_min_point, y_max_point, y_min_point, z_max_point, z_min_point, "cube_name");
@@ -83,3 +84,11 @@ x_max_pointなどの点の座標を表す引数はdouble型です．
 ```
 viewer.setRepresentationToWireFrameForAllActors();
 ```
+
+## 線を引く
+線を引きたいときは下記の関数を使用してください．
+
+```
+viewer.addLine(pcl::PointXYZ center, pcl::PointXYZ vector, double r, double g, double b, std::string id = "line", int viewport = 0)
+```
+centerは表示したいラインの根本，vectorは先端の点と考えてください．r,g,bはこれまで通り色です．ただ，0~1の値を取りますので注意してください．

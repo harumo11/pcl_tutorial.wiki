@@ -67,12 +67,13 @@ Eigen::Quaternionf quat(rotational_matrix);
 //Cubeをビューワーに設定
 viwer.addCube(position, quat, x_length, y_length, z_length, "cube_name");
 ```
-ここで，x_length,y_length,z_lengthは各辺の長さで，単位はmです
+ここで，double型のx_length,y_length,z_lengthは各辺の長さで，単位はmです.
 この他にもaddCube関数は下記のようなバージョンもあります．
 ```
 viewer.addCube(position, quat, x_max_point, x_min_point, y_max_point, y_min_point, z_max_point, z_min_point, "cube_name");
 ```
 こちらのほうが引数の設定がわかりやすいかもしれませんね．
+x_max_pointなどの点の座標を表す引数はdouble型です．
 
 しかし，実際に表示してみればわかりますが，
 箱は面が塗りつぶされてしまっていて，中が見れません．

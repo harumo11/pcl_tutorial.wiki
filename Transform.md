@@ -1,6 +1,6 @@
 # 点群を移動させたり，回転させたりする関数
 
-平行移動は下記の関数で行います．
+平行移動と回転は同時に下記の関数で行います．
 
 ```
 pcl::transformPointCloud(src_cloud, dist_cloud, eigen_transform_matrix)

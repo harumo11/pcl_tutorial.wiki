@@ -29,7 +29,7 @@ pcl::transformPointCloud(*src_cloud_ptr, *dist_cloud_ptr, eigen_transform_matrix
 |0 0 0 1|
 ```
 みたいなやつです．上のは平行移動だけの同次行列ですね．
-では，回転行列を作っていきましょう．加点行列は３次元の場合，回転を表す3x3の行列と3要素のベクトルからなります．
+では，回転行列を作っていきましょう．同次回転行列は３次元の場合，回転を表す3x3の行列と3要素のベクトルからなります．
 ```
 //単位行列で回転行列を埋めます．
 Eigen::Matrix4f transform = Eigen::Matrix4f::Edentity();

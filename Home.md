@@ -19,7 +19,7 @@
 
 ## 処理
 - [点群の移動・回転](https://github.com/harumo11/pcl_tutorial/wiki/Transform)
-### バウンディングボックス
+### [バウンディングボックス](https://github.com/harumo11/pcl_tutorial/wiki/Baundingbox)
 - Object Oriented Bounding Box
 - Axis Aligned Bounding Box
 

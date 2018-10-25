@@ -26,8 +26,8 @@ pclには２種類のバウンディングボックス作成アルゴリズム�
 
 |返り値|関数名|説明|
 |-----|-----|----|
-|bool |getMomentOfInertia(std::vector<float>& moment_of_inertia)|もし，trueならば慣性モーメントが返ってきます．バウンディングボックスには関係ありません|
-|bool |getEccentricity(std::vector<float>& eccentricity)|もし，trueなら離心率(eccentricity)が返ってきます．バウンディングボックスには関係ありません|
+|bool |getMomentOfInertia(std::vector\<float\>& moment_of_inertia)|もし，trueならば慣性モーメントが返ってきます．バウンディングボックスには関係ありません|
+|bool |getEccentricity(std::vector\<float\>& eccentricity)|もし，trueなら離心率(eccentricity)が返ってきます．バウンディングボックスには関係ありません|
 |bool |getAABB(pcl::PointXYZ& min_point, pcl::PointXYZ& max_point)|compute()で得られたAABBの結果を返します.具体的にはバウンディングボックスの基底から最も近い点と，最も遠い点が返ってきます．AABBは各軸に平行なので，２点の情報だけで六面体を構成することができます．|
 |bool|getOBB(pcl::PointXYZ& min_point, pcl::PointXYZ& max_point, pcl::PointXYZ& position_obb, Eigen::Matrix3f& rotational_matrix_obb)|compute()で得られたOBBを返します．OBBは点群によって傾くのでバウンディングボックスの中心点の位置と姿勢と辺の長さ（min_point, max_point)で構成されます|
 |bool |getEigenValue(float& major, float& middle, float& minor)|バウンディングボックスを生成するための計算途中で使用した固有値を返します.major,middle,minorの順に固有値が小さくなります．|

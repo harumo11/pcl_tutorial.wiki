@@ -17,9 +17,9 @@ pclには２種類のバウンディングボックス作成アルゴリズム�
 
 |呼び出す順番|クラス名・関数名|説明|
 |----------|-------------|---|
-|1|pcl::MomentOfInertiaEstimation<pcl::PointXYZ>|OOBやAABBはこのクラスに点群を入力することによって作成されます．今回もpcl::PointXYZを用いていることを前提に説明します|
-|2|setInputCloud(pcl::PointCloud)|この関数でバウンディングボックスを作成するための点群を引数として渡します．|
-|3|compute()|各種の計算を実行します．計算が実行されたので，あとは，このクラスからOOBなどの計算結果を取り出すだけです．|
+|1|pcl::MomentOfInertiaEstimation\<pcl::PointXYZ\>|OOBやAABBはこのクラスに点群を入力することによって作成されます．今回もpcl::PointXYZを用いていることを前提に説明します|
+|2|MomentOfInertiaEstimation.setInputCloud(pcl::PointCloud)|この関数でバウンディングボックスを作成するための点群を引数として渡します．|
+|3|MomentOfInertiaEstimation.compute()|各種の計算を実行します．計算が実行されたので，あとは，このクラスからOOBなどの計算結果を取り出すだけです．|
 
 各種計算が終わったので，計算結果をpcl::MomentOfInertiaEstimation<pcl::PointXYZ>クラスから取り出します．
 計算結果の取り出しには下記の関数を使用できます．

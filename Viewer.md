@@ -3,10 +3,10 @@
 点群**pcl::PointCloud<>** を表示するために，ビューワーが存在します．
 このビューワーはとてもかんたんに利用することが可能です．
 
-たとえば,**pcl::PointCloud\<pcl::PointXYZ\>** を表示したい場合は
+たとえば,**pcl::PointCloud\<pcl::PointXYZ\>::Ptr** を表示したい場合は
 ```
 pcl::visualization::PCLVisualizer viewer("viewer_name");
-viewer.addPointCloud<pcl::PointXYZ>(point_cloud, "cloud_name");
+viewer.addPointCloud<pcl::PointXYZ>(point_cloud_ptr, "cloud_name");
 ```
 というふうにたった２行で表示させることが可能です．
 ちなみに，デフォルトではビューワーの正面はｚ軸（青）になっています．

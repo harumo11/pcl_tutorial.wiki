@@ -5,7 +5,7 @@
 
 たとえば,**pcl::PointCloud\<pcl::PointXYZ\>** を表示したい場合は
 ```
-pcl::visualization::PC:Visualizer viewer("viewer_name");
+pcl::visualization::PCLVisualizer viewer("viewer_name");
 viewer.addPointCloud<pcl::PointXYZ>(point_cloud, "cloud_name");
 ```
 というふうにたった２行で表示させることが可能です．
